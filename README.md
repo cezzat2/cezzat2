@@ -2,7 +2,7 @@
 
 `student · developer · Czech Republic`
 
-> 🟢 Currently building **[Desklace](https://github.com/cezzat2/Desklace-releases)** – one mouse, one keyboard, two PCs
+> 🟢 Currently building **[Desklace](https://desklace.pages.dev/)** – one mouse, one keyboard, two PCs
 
 <table>
 <tr>
@@ -36,6 +36,6 @@
 | Project | What it is | Language |
 |---|---|---|
 | 🖱️ [Desklace](https://github.com/cezzat2/Desklace-releases) | Free software KVM for Windows & macOS – shared mouse, keyboard, clipboard, files, sound and windows | C# |
-| 🎮 PixelHop | Retro platformer – jump, dodge, survive deadly slimes (school team project) | GDScript |
+| 🎮 [PixelHop]((https://playpixelhop.pages.dev/)) | Retro platformer – jump, dodge, survive deadly slimes (school team project) | GDScript |
 
 <p align="center">⭐ Like Desklace? <a href="https://github.com/cezzat2/Desklace-releases/releases/latest">Download it here</a></p>
