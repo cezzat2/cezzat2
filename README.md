@@ -1,8 +1,8 @@
 # Adam Šubrt
 
-`student · developer · Czech Republic`
+`Student · Junior Software Engineer · Czech Republic`
 
-> 🟢 Currently building **[Desklace](https://desklace.pages.dev/)** – one mouse, one keyboard, two PCs
+> 🟢 Currently working on **[Desklace](https://desklace.pages.dev/)** – one mouse, one keyboard, two PCs
 
 <table>
 <tr>
@@ -10,16 +10,19 @@
 
 ### ⚡ About me
 
-- I like making things that people actually use – desktop tools, web apps and games.
+- Junior developer and student from Czechia.
+- I'm learning everything at school and through my own projects.
+- Beyond code, I build/repair PCs and handle basic electronics work.
 - I hate vibe coding, but I do it.
-- I write desktop apps in **C#** and games in **GDScript** (Godot).
 
 </td>
 <td valign="top" width="50%">
 
-### 🎯 Right now
+### 📫 Contact
 
-- Shipping new [Desklace](https://github.com/cezzat2/Desklace-releases/releases) releases
+- 🌐 [cezzat2.pages.dev](https://cezzat2.pages.dev/)
+- ✉️ [adam.subrt@subi.cz](mailto:adam.subrt@subi.cz)
+- 📷 [Instagram](https://www.instagram.com/cezzat2_/)
 
 </td>
 </tr>
@@ -28,14 +31,15 @@
 <h3 align="center">💻 Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,js,php,html,css,godot" alt="C#, C++, JavaScript, PHP, HTML, CSS, GDScript (Godot)" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,godot,html,css,php,js,postgres" alt="C#, C++, GDScript (Godot), HTML, CSS, PHP, JavaScript, PostgreSQL" />
 </p>
+<p align="center"><sub>C# · C++ · GDScript · HTML/CSS · PHP · JavaScript · SQL · PostgreSQL</sub></p>
 
 ### 📂 Projects
 
-| Project | What it is | Language |
+| Project | What it is | Tech |
 |---|---|---|
-| 🖱️ [Desklace](https://desklace.pages.dev/) | Free software KVM for Windows & macOS – shared mouse, keyboard, clipboard, files, sound and windows | C# |
-| 🎮 [PixelHop](https://playpixelhop.pages.dev/) | Retro platformer – jump, dodge, survive deadly slimes (school team project) | GDScript |
+| 🖱️ [Desklace](https://desklace.pages.dev/) | Software KVM: one mouse and keyboard for two computers over LAN. Encrypted connection (mutual TLS), shared clipboard, files and drag & drop across the screen edge. | C# · Windows · macOS |
+| 🎮 [PixelHop](https://playpixelhop.pages.dev/) | Retro platformer, a school project. Runs in the browser (web export). | Godot 4 · GDScript · WebAssembly |
 
-<p align="center">⭐ Like Desklace? <a href="https://github.com/cezzat2/Desklace-releases/releases/latest">Download it here</a></p>
+<p align="center">🌐 More on my website: <a href="https://cezzat2.pages.dev/">cezzat2.pages.dev</a></p>
