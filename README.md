@@ -2,7 +2,7 @@
 
 `student · developer · Czech Republic`
 
-> 🟢 Currently building **[Desklace](https://github.com/cezzat2/Desklace-releases)** – one mouse & keyboard for two PCs
+> 🟢 Currently building **[Desklace](https://github.com/cezzat2/Desklace-releases)** – one mouse, one keyboard, two PCs
 
 <table>
 <tr>
